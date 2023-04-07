@@ -7,7 +7,7 @@
 
 **GOAL**: This project serves as a refresher for building software in the C programming language. In particular, the project will involve a review of Linux system calls, buffering file I/O, memory management, etc.
 
-**IMPORTANT**: Please read [SETUP.md](./SETUP.md) on setting up the development environment.
+**IMPORTANT**: Please read [SETUP](https://github.com/UCSC-CSE-130/project1-bobcat/wiki/SETUP) on setting up the development environment.
 
 ## Project Details
 
@@ -67,4 +67,4 @@ In addition to the functionality described above, `bobcat` should meet the follo
 - Use `warn(3)` to produce warnings. Pass the file name to match the output of `cat`.
 - To check the return code of your program, run your program until completion and then type `echo $?` in your terminal.
 - Use `valgrind --leak-check=full` to check your program for memory leaks
-- Make sure your code works on the environment described in [SETUP.md](./SETUP.md)
+- Make sure your code works on the environment described in [SETUP](https://github.com/UCSC-CSE-130/project1-bobcat/wiki/SETUP)
