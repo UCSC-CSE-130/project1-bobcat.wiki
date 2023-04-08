@@ -57,7 +57,7 @@ In addition to the functionality described above, `bobcat` should meet the follo
 - `bobcat` must be reasonably space efficient: it should use at most 1MB of memory regardless of input.
 - `bobcat` must not leak any memory (i.e., it should free all memory that it allocates).
 - `bobcat` should not crash
-- `bobcat` must use the `read` and `write` system calls.
+- `bobcat` must use the `read` and `write` system calls for reading a file and writing to the standard output.
   - In particular, it cannot use the following functions from the `stdio.h` library: `fwrite`, `fread`, variants of `put` and `get`.
 - `bobcat` cannot use functions, like `system(3)`, that execute external programs.
 - all source files must be formatted using `clang-format`. run `make format` to format `bobcat.c`.
