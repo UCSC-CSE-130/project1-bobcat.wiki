@@ -61,6 +61,7 @@ In addition to the functionality described above, `bobcat` should meet the follo
   - In particular, it cannot use the following functions from the `stdio.h` library: `fwrite`, `fread`, variants of `put` and `get`.
 - `bobcat` cannot use functions, like `system(3)`, that execute external programs.
 - all source files must be formatted using `clang-format`. run `make format` to format `bobcat.c`.
+- You may modify `Makefile` to add scripts, but when you submit, make sure that `make` produces the `bobcat` executable using `clang` with `-Wall -Wextra -Werror -std=c11 -pedantic` flags.
 
 ## Hints
 
