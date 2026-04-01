@@ -63,6 +63,15 @@ In addition to the functionality described above, `bobcat` should meet the follo
 - all source files must be formatted using `clang-format`. run `make format` to format `bobcat.c`.
 - You may modify `Makefile` to add scripts, but when you submit, make sure that `make` produces the `bobcat` executable using `clang` with `-Wall -Wextra -Werror -std=c11 -pedantic` flags.
 
+## Rubric
+
+84 points will come from the autograder.
+
+The remaining 16 points are graded manually based on whether the implementation meets the requirements described in the Notes section:
+
+- 8 points for buffering file input and output and using at most 1MB of memory regardless of input.
+- 8 points for using the `read` and `write` system calls, and for not using prohibited `stdio.h` functions.
+
 ## Hints
 
 - Use `read(2)` to read a file and `write(2)` to write to the standard output.
